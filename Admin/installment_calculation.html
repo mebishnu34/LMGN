@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loan Installment Calculator</title>
+</head>
+
+<body>
+
+<div class="loan-box">
+
+    <h2>Loan Installment Schedule</h2>
+
+    <table width="50%" border="0" cellpadding="2">
+        <tr>
+            <td>Loan Amount:</td>
+            <td align="left"><input type="number" id="loanAmount" min="1" style="height:30px;"></td>
+        </tr>
+        <tr>
+            <td>Interest Rate:</td>
+            <td align="left"><input type="number" id="intrate"  min="1" style="height:30px;"></td>
+        </tr>
+        <tr>
+        <td>Year:</td>
+        <td align="left"><input type="number" id="years" style="height:30px;"></td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center"> <button onclick="calculateLoan()">Calculate</button></td>
+        </tr>
+    </table>
+    </div>
+
+       <div id="summary"></div>
+
+    <table class="table_installment">
+        <thead>
+            <tr>
+                 <th>सि.नं.</th>
+                <th>शुरु मौज्दात</th>
+                <th>किस्ता रकम</th>
+                <th>ब्याज</th>
+                <th>साँवा</th>
+                <th>बाकि</th>
+            </tr>
+        </thead>
+
+        <tbody id="loanTable"></tbody>
+
+    </table>
+
+</div>
+
+<script type="text/javascript" src="../script/installment.js"></script>
+</body>
+</html>
+

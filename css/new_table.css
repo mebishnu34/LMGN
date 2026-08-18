@@ -1,0 +1,179 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f7fc;
+}
+
+.table_share{
+     width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    margin: 20px 0;
+    border: 1px solid #b5c7d8;
+}
+
+.table_share th {
+    background: #2F75B5;
+    color: #ffffff;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #9eb6ce;
+    font-weight: bold;
+}
+
+/* Table Cells */
+.table_share td {
+    padding: 10px;
+    border: 2px solid #d0d7de;
+}
+
+/* Alternate Row Color */
+.table_share tr:nth-child(even) {
+    background: #9eb6ce;
+}
+
+.table_share tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+/* Mouse Hover Effect */
+.table_share tbody tr:hover {
+    background: #b5c7d8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Optional: Highlight Cell on Hover */
+.table_share tbody td:hover {
+    background: #ffe082;
+}
+
+/* Table Border Radius */
+.table_share {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Center Text */
+.table_share th,
+.table_share td {
+    vertical-align: middle;
+}
+
+
+.table_saving{
+     width: 120%;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    margin: 20px 0;
+    border: 1px solid #b5c7d8;
+}
+
+.table_saving th {
+    background: #2F75B5;
+    color: #ffffff;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #9eb6ce;
+    font-weight: bold;
+}
+
+/* Table Cells */
+.table_saving td {
+    padding: 10px;
+    border: 2px solid #d0d7de;
+}
+
+/* Alternate Row Color */
+.table_saving tr:nth-child(even) {
+    background: #9eb6ce;
+}
+
+.table_saving tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+/* Mouse Hover Effect */
+.table_saving tbody tr:hover {
+    background: #b5c7d8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Optional: Highlight Cell on Hover */
+.table_saving tbody td:hover {
+    background: #ffe082;
+}
+
+/* Table Border Radius */
+.table_saving {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Center Text */
+.table_saving th,
+.table_saving td {
+    vertical-align: middle;
+}
+
+
+.table_loan{
+     width: 120%;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    margin: 20px 0;
+    border: 1px solid #b5c7d8;
+}
+
+.table_loan th {
+    background: #2F75B5;
+    color: #ffffff;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #9eb6ce;
+    font-weight: bold;
+}
+
+/* Table Cells */
+.table_loan td {
+    padding: 10px;
+    border: 2px solid #d0d7de;
+}
+
+/* Alternate Row Color */
+.table_loan tr:nth-child(even) {
+    background: #9eb6ce;
+}
+
+.table_loan tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+/* Mouse Hover Effect */
+.table_loan tbody tr:hover {
+    background: #b5c7d8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Optional: Highlight Cell on Hover */
+.table_loan tbody td:hover {
+    background: #ffe082;
+}
+
+/* Table Border Radius */
+.table_loan {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Center Text */
+.table_loan th,
+.table_loan td {
+    vertical-align: middle;
+}
+
+

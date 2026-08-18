@@ -1,0 +1,45 @@
+2026-05-31 17:14:04
+The system cannot find the path specified.
+
+2026-05-31 17:14:13
+The system cannot find the path specified.
+
+2026-05-31 17:14:16
+The system cannot find the path specified.
+
+2026-05-31 17:34:57
+The system cannot find the path specified.
+
+2026-05-31 17:34:59
+The system cannot find the path specified.
+
+2026-05-31 17:38:21
+"C:\Program Files\NAPS2\NAPS2.Console.exe" -o "C:\xampp\htdocs\LMGN\Admin/scans\SCAN_20260531_173821.pdf" -p "EpsonL3110" --enableocr --ocrlang "eng" --deskew -f -v
+The system cannot find the path specified.
+Return Code: 1
+--------------------------------------------------
+2026-05-31 17:38:24
+"C:\Program Files\NAPS2\NAPS2.Console.exe" -o "C:\xampp\htdocs\LMGN\Admin/scans\SCAN_20260531_173824.pdf" -p "EpsonL3110" --enableocr --ocrlang "eng" --deskew -f -v
+The system cannot find the path specified.
+Return Code: 1
+--------------------------------------------------
+2026-05-31 17:38:25
+"C:\Program Files\NAPS2\NAPS2.Console.exe" -o "C:\xampp\htdocs\LMGN\Admin/scans\SCAN_20260531_173825.pdf" -p "EpsonL3110" --enableocr --ocrlang "eng" --deskew -f -v
+The system cannot find the path specified.
+Return Code: 1
+--------------------------------------------------
+2026-05-31 17:40:26
+"C:\Program Files\NAPS2\NAPS2.Console.exe" -o "C:\xampp\htdocs\LMGN\Admin/scans\SCAN_20260531_174026.pdf" -p "EpsonL3110" --enableocr --ocrlang "eng" --deskew -f -v
+The system cannot find the path specified.
+Return Code: 1
+--------------------------------------------------
+2026-05-31 17:40:27
+"C:\Program Files\NAPS2\NAPS2.Console.exe" -o "C:\xampp\htdocs\LMGN\Admin/scans\SCAN_20260531_174027.pdf" -p "EpsonL3110" --enableocr --ocrlang "eng" --deskew -f -v
+The system cannot find the path specified.
+Return Code: 1
+--------------------------------------------------
+2026-05-31 17:40:29
+"C:\Program Files\NAPS2\NAPS2.Console.exe" -o "C:\xampp\htdocs\LMGN\Admin/scans\SCAN_20260531_174029.pdf" -p "EpsonL3110" --enableocr --ocrlang "eng" --deskew -f -v
+The system cannot find the path specified.
+Return Code: 1
+--------------------------------------------------

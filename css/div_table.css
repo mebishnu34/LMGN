@@ -1,0 +1,245 @@
+body 
+{
+	 margin-top:0px;
+}
+.banner_1
+ {
+ 	border-style: solid solid solid solid;
+	border-width: 0px 1px 0px 0px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	float:left;
+	padding: 10px;
+}
+
+.banner_2
+ {
+ 	width:70%;
+	height: 100px;
+ 	border-style: solid solid solid solid;
+	border-width: 0px 0px 0px 0px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	float:left;
+	padding: 5px;
+	background-color:darkgreen;
+	font-size: 20pt;
+	color: #FFFFFF;
+	align-content:center;
+	font-weight: bold;
+	text-align: center;
+
+}
+
+.banner_3
+ {
+ 	border-style: solid solid solid solid;
+	border-width: 0px 0px 0px 1px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	float:left;
+	padding: 10px;
+}
+
+.left_frame
+ {
+ 	width:25%;
+ 	border-style: solid solid solid solid;
+	border-width: 1px 1px 1px 1px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	float:left;
+	padding: 5px;
+	margin:auto;
+	margin-top:0px;
+  	background-color:#336699;
+  	box-shadow:1px 5px 10px 1px blue; /*5 Distance to right, 20px Distance Down,  10px stroke, 1px shadow width pink;*/
+}
+.right_frame
+ {
+ 	width:35%;
+ 	border-style: solid solid solid solid;
+	border-width: 1px 1px 1px 1px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	float:right;
+	padding: 5px;
+	margin:auto;
+	margin-top:0px;
+  	background-color:#336699;
+  	box-shadow:1px 5px 10px 1px blue; /*5 Distance to right, 20px Distance Down,  10px stroke, 1px shadow width pink;*/
+}
+
+.details_frame_index
+ {
+	width:45%;
+ 	border-style: solid solid solid solid;
+	border-width: 0px 0px 0px 2px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	float:left;
+	padding: 5px;
+	overflow-wrap: break-word;
+}
+
+.details_frame
+ {
+	width:70%;
+ 	border-style: solid solid solid solid;
+	border-width: 0px 0px 0px 0px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	float:left;
+	padding: 5px;
+	overflow-wrap: break-word;
+}
+
+.details_frame_index
+ {
+	width:60%;
+ 	border-style: solid solid solid solid;
+	border-width: 1px 1px 1px 1px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	float:left;
+	padding: 5px;
+	overflow-wrap: break-word;
+}
+
+.letter
+ {
+	width:80%;
+ 	border-style: solid solid solid solid;
+	border-width: 5px 5px 5px 5px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	padding: 15px;
+	/*overflow-wrap: break-word;*/
+	align:Center;
+	font-size:20px;
+}
+
+.content {
+  max-width: 90%;
+  margin-top:0px;
+  margin:auto;
+  background: white;
+  padding: 10px;
+  
+}
+
+
+.body_table
+{
+	width:100%;
+	/*border-style: solid;
+	border-style: dotted; 
+	border-style: dotted;
+	border-style: dashed;
+	border-style: double;
+	border-style: groove;
+	border-style: ridge;
+	border-style: inset
+	border-style: outset;
+	border-style: none;
+	border-style: hidden;*/
+	border-style: solid dotted solid dotted;
+	border-width: 20px 4px 10px 4px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	/*border-color:#0000CC;*/
+	float:left;
+	padding: 10px;
+
+	/* Font Formatting */
+	
+	color:#111;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	font-weight:Normal;
+	letter-spacing:0px;
+	line-height:20px;
+	text-shadow: 0 0 1px #000000;
+	text-align:justify;
+
+}
+
+.main_banner
+{
+	width:100%;
+	border-style: solid dotted solid dotted;
+	border-width: 1px 1px 1px 1px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	/*border-color:#0000CC;*/
+	float:left;
+	padding: 5px 5px;
+	background: #FFFFFF;
+
+}
+.middle_row
+{
+	vertical-align:top;
+	width:100%;
+	border-style: solid dotted solid dotted;
+	border-width: 1px 1px 1px 1px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue geen; /* red top, green right, blue bottom and yellow left */
+	/*border-color:#0000CC;*/
+	float:left;
+	padding: 5px;
+
+}
+
+.footer_row
+{
+	width:100%;
+	border-style: solid dotted solid dotted;
+	border-width: 0px 0px 0px 0px; /* 25px top, 10px right, 4px bottom and 35px left */
+	border-color: red green blue green; /* red top, green right, blue bottom and yellow left */
+	background-color:#99CCFF;
+	float:left;
+	padding: 5px;
+	
+	/* Font Formatting */
+	
+	color:#111;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	font-weight:Normal;
+	letter-spacing:2px;
+	line-height:20px;
+	text-shadow: 0 0 1px #000000;
+	text-align:center;
+
+
+}
+
+
+h1:hover 
+{
+background-color: #ddd;
+}
+
+h2 
+{
+/* Font Formatting */
+	
+	color:#111;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:16px;
+	font-weight:bold;
+	letter-spacing:2px;
+	line-height:20px;
+	text-shadow: 0 0 0px #000000;
+	text-align:center;
+	text-decoration: underline;
+	
+}
+
+.transparent
+	{
+		opacity:0.6;
+	}
+
+.content {
+  padding: 16px;
+}
+
+.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.sticky + .content {
+  padding-top: 102px;
+}
